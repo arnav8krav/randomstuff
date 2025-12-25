@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="eiffelimage.jpg">
+</head>
+<body>
+    
+    <p id="myParagraph">Login Page: &#9830;</p>
+    <button id="darkMode" onclick="darkFunction()">Enable Dark Mode</button>
+    <button id="whiteMode" onclick="whiteFunction()">Disable Dark Mode</button>
+
+    <form>
+        <input type="text">
+    </form>
+
+    <a href="/index2.html" target="_blank">jump to the second file</a>
+
+    <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">Link to gmail</a>
+
+    <a href="https://en.wikipedia.org/wiki/Phishing">
+        <img src="/eiffelimage.jpg" alt="picture of the eiffel tower">
+    </a>
+
+
+
+
+
+
+
+    <img src="USAMAP.png" alt="map of the USA" usemap="#mapAmerica" style="width: 500px;">
+
+
+    <map name="mapAmerica">
+        <area shape="rect" coords="200,50, 300, 100" href="USAMAP.png" alt="rando spot" onclick="wisconsin()">
+    </map>
+
+
+
+    <table style="width: 100%;">
+        <tr>
+            <td>Element 1</td>
+            <td>Element 2</td>
+            <td>Element 3</td>
+        </tr>
+        <tr>
+            <td>1+1=2</td>
+            <td>2-2=0</td>
+            <td>hello world</td>
+        </tr>
+    </table>
+    
+
+
+
+    <ol>
+        <li>this is the first item of my ordered list</li>
+        <li>this is item 2</li>
+    </ol>
+
+    <ul>
+        <li>this is an unordered list</li>
+        <li>element not 2</li>
+    </ul>
+
+    <dl>
+        <dt>
+            main item 1
+        </dt>
+        <dd>sub item 1</dd>
+    </dl>
+
+
+    <div class="sideBySide">
+        <div style="background-color: red; color: white; padding: 16px; display: inline-block;">
+        <h2>Title in section</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati non, aspernatur a neque ipsa accusamus, eos ab consequatur necessitatibus aliquam maxime incidunt harum voluptas quidem commodi impedit eum suscipit natus?</p>
+    </div>
+    <div style="background-color: blue; color: white; padding: 16px; display: inline-block;">
+        <h2>Title in section</h2>
+        <p>random text</p>
+    </div>
+
+    </div>
+
+    <h1>Quiz</h1>
+    <div>
+        <h3>Question 1</h3>
+        <p>1+1=?</p>
+        <input type="radio" id="o1" name="q1" value="a">
+        <label for="o1">17</label>
+        <input type="radio" id="o2" name="q1" value="b">
+        <label for="o1">23423</label>
+        <input type="radio" id="o3" name="q1" value="c">
+        <label for="o1">2</label>
+        <input type="radio" id="o4" name="q1" value="d">
+        <label for="o1">923</label>
+    </div>
+
+    <button style="width: 100px; background-color: green; color: white; border-radius: 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;" 
+    onclick="checkAnswer()">Submit Answer</button>
+
+    
+
+    <script src="./main.js"></script>
+</body>
+</html>
